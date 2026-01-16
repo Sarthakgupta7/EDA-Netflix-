@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 git add .
 git commit -m "Initial commit: Netflix EDA project"
+netflix.db
+

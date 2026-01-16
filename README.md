@@ -24,6 +24,16 @@ This project performs Exploratory Data Analysis (EDA) on a real-world Netflix Mo
   - Content growth over years
   - Rating distribution
   - Top content-producing countries
+  
+## 🗄 SQL Analysis
+- Stored cleaned data into a SQLite database.
+- Executed SQL queries using GROUP BY, ORDER BY, and LIMIT.
+- Analyzed:
+  - Movies vs TV Shows distribution
+  - Content growth by year
+  - Top content-producing countries
+  - Rating-wise content distribution
+
 
 ## 📊 Key Insights
 - Movies dominate the Netflix catalog compared to TV Shows.
